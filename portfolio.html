@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Featured projects — developer portfolio." />
+    <title>Featured Projects | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css?v=92" />
+  </head>
+  <body>
+    <div class="page page--nav-overlay">
+      <header class="site-header site-header--transparent" id="top">
+        <div class="container header-inner">
+          <a href="index.html" class="brand" aria-label="Home">
+            <img
+              class="brand-logo"
+              src="assets/img/logo.png"
+              alt="devix."
+              width="144"
+              height="40"
+            />
+          </a>
+
+          <nav class="nav-desktop" aria-label="Primary">
+            <ul class="nav-menu">
+              <li>
+                <a href="index.html" class="nav-link"
+                  >Home <span class="nav-chevron" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li><a href="about.html" class="nav-link">About me</a></li>
+              <li>
+                <a href="portfolio.html" class="nav-link is-active"
+                  >Pages <span class="nav-chevron" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a href="index.html#services" class="nav-link"
+                  >Services <span class="nav-chevron" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a href="index.html#blog" class="nav-link"
+                  >Blog <span class="nav-chevron" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-cta-wrap">
+            <a class="header-cta" href="mailto:you@email.com">Merkulove@Design.Com</a>
+          </div>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Open menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <div class="mobile-menu-backdrop" data-close-menu></div>
+        <div class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Navigation">
+          <button
+            type="button"
+            class="mobile-menu-close"
+            data-close-menu
+            aria-label="Close menu"
+          >
+            &times;
+          </button>
+          <nav aria-label="Mobile">
+            <a href="index.html">Home</a>
+            <a href="about.html">About me</a>
+            <a href="portfolio.html">Pages</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#blog">Blog</a>
+            <a href="index.html#contact">Contact</a>
+          </nav>
+          <a class="header-cta header-cta--block" href="mailto:you@email.com"
+            >Merkulove@Design.Com</a
+          >
+        </div>
+      </div>
+
+      <div class="marquee-bar" aria-hidden="true">
+        <div class="marquee-bar__track">
+          <span
+            >Color Theory <i class="marquee-dot"></i> UI/UX Design <i class="marquee-dot"></i> Web
+            Development <i class="marquee-dot"></i> Product Design <i class="marquee-dot"></i>
+            JavaScript, HTML, CSS, &amp; more <i class="marquee-dot"></i> Frontend &amp; Backend
+            Expertise <i class="marquee-dot"></i> Interaction Design <i class="marquee-dot"></i>
+            Responsive UI/UX Design <i class="marquee-dot"></i> Information Architecture
+            <i class="marquee-dot"></i> Design Process</span
+          >
+          <span aria-hidden="true"
+            >Color Theory <i class="marquee-dot"></i> UI/UX Design <i class="marquee-dot"></i> Web
+            Development <i class="marquee-dot"></i> Product Design <i class="marquee-dot"></i>
+            JavaScript, HTML, CSS, &amp; more <i class="marquee-dot"></i> Frontend &amp; Backend
+            Expertise <i class="marquee-dot"></i> Interaction Design <i class="marquee-dot"></i>
+            Responsive UI/UX Design <i class="marquee-dot"></i> Information Architecture
+            <i class="marquee-dot"></i> Design Process</span
+          >
+        </div>
+      </div>
+
+      <main>
+        <section class="page-hero" aria-labelledby="page-title">
+          <div class="page-hero-shape page-hero-shape--1" aria-hidden="true">
+            <img src="assets/img/hero-shape-1.png" alt="" width="666" height="888" />
+          </div>
+          <div class="page-hero-shape page-hero-shape--2" aria-hidden="true">
+            <img src="assets/img/hero-shape-2.png" alt="" width="702" height="670" />
+          </div>
+          <div class="container page-hero-inner">
+            <div class="page-hero-left">
+              <h1 id="page-title" class="page-title">
+                <span>Featured</span>
+                <span>Projects</span>
+              </h1>
+              <ol class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li aria-current="page">Projects</li>
+              </ol>
+            </div>
+            <p class="page-hero-desc">
+              Explore our curated collection of projects where creativity and functionality converge
+              to deliver exceptional results.
+            </p>
+          </div>
+        </section>
+
+        <section class="portfolio-list section-pad" aria-label="Project list">
+          <div class="container">
+            <article class="portfolio-card">
+              <div class="portfolio-thumb">
+                <img src="assets/img/portfolio/01.jpg" alt="Streamity project preview" />
+                <a href="#" class="portfolio-play" aria-label="Watch project video">
+                  <span class="portfolio-play-icon"></span>
+                </a>
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-body-main">
+                  <h2 class="portfolio-name"><a href="#">Streamity</a></h2>
+                  <p class="portfolio-subtitle">The Ultimate Gaming Dashboard</p>
+                  <h3 class="portfolio-tech">
+                    <span>Technologies:</span> Vue.js, D3.js, Vuetify, Python (FastAPI), PostgreSQL
+                    …
+                  </h3>
+                </div>
+                <p class="portfolio-desc">
+                  Penatibus gravida diam habitasse scelerisque finibus urna dignissim? Ante praesent
+                  tincidunt phasellus eu class ac. Hendrerit interdum massa feugiat tempus diam;
+                  sollicitudin venenatis erat.
+                </p>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-thumb">
+                <img src="assets/img/portfolio/02.jpg" alt="InCrypto project preview" />
+                <a href="#" class="portfolio-play" aria-label="Watch project video">
+                  <span class="portfolio-play-icon"></span>
+                </a>
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-body-main">
+                  <h2 class="portfolio-name"><a href="#">InCrypto</a></h2>
+                  <p class="portfolio-subtitle">Crypto Portfolio &amp; Analytics</p>
+                  <h3 class="portfolio-tech">
+                    <span>Technologies:</span> React.js, Node.js, MongoDB, AWS, OpenAI API
+                  </h3>
+                </div>
+                <p class="portfolio-desc">
+                  As the lead developer, I architected the application, implemented core features,
+                  and coordinated delivery with a small team focused on mood tracking and insights.
+                </p>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-thumb">
+                <img src="assets/img/portfolio/03.jpg" alt="Furnix project preview" />
+                <a href="#" class="portfolio-play" aria-label="Watch project video">
+                  <span class="portfolio-play-icon"></span>
+                </a>
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-body-main">
+                  <h2 class="portfolio-name"><a href="#">Furnix</a></h2>
+                  <p class="portfolio-subtitle">Furniture E-commerce Experience</p>
+                  <h3 class="portfolio-tech">
+                    <span>Technologies:</span> React.js, Node.js, MongoDB, AWS, OpenAI API
+                  </h3>
+                </div>
+                <p class="portfolio-desc">
+                  Suspendisse eros mollis eget egestas lorem conubia. Imperdiet interdum nullam morbi
+                  himenaeos parturient praesent fermentum mattis nisl lobortis fringilla pharetra.
+                </p>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-thumb">
+                <img src="assets/img/portfolio/04.jpg" alt="Sailex project preview" />
+                <a href="#" class="portfolio-play" aria-label="Watch project video">
+                  <span class="portfolio-play-icon"></span>
+                </a>
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-body-main">
+                  <h2 class="portfolio-name"><a href="#">Sailex</a></h2>
+                  <p class="portfolio-subtitle">Marine Services Directory</p>
+                  <h3 class="portfolio-tech">
+                    <span>Technologies:</span> WordPress, PHP, MySQL, Google Maps API
+                  </h3>
+                </div>
+                <p class="portfolio-desc">
+                  Conubia consequat metus cubilia dictum pretium tellus ultricies. Sem ad et senectus
+                  erat montes sagittis class cursus venenatis porta magnis ac dis amet.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
